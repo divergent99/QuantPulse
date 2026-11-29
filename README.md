@@ -133,8 +133,8 @@ quantpulse/
 │       └── risk_agent.py         # LangGraph agent + Nova Lite calls
 ├── assets/
 │   ├── warp.js                   # Three.js star field background
-│   ├── banner.png                # Project banner
-│   └── demo.png                  # Demo screenshot
+│   ├── banner.jpg                # Project banner
+│   └── demo.jpg                  # Demo screenshot
 ├── .env.example
 ├── requirements.txt
 ├── railway.toml
